@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "Home",
+    "property": "Property",
+    "gallery": "Gallery",
+    "booking": "Book Now",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Your Perfect Stay in Luxor",
+    "subtitle": "Experience Egyptian Hospitality",
+    "description": "Discover ancient wonders while enjoying modern luxury in our beautiful house",
+    "checkAvailability": "Check Availability",
+    "bookNow": "Book Now",
+    "viewGallery": "View Gallery"
+  },
+  "property": {
+    "title": "About The Property",
+    "overview": "Overview",
+    "amenities": "Amenities",
+    "location": "Location",
+    "rules": "House Rules",
+    "perNight": "per night",
+    "guests": "Guests",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "beds": "Beds"
+  },
+  "booking": {
+    "title": "Book Your Stay",
+    "checkIn": "Check In",
+    "checkOut": "Check Out",
+    "guests": "Number of Guests",
+    "personalInfo": "Personal Information",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "nationality": "Nationality",
+    "message": "Special Requests (Optional)",
+    "nights": "nights",
+    "totalPrice": "Total Price",
+    "submit": "Confirm Booking",
+    "success": "Booking confirmed successfully!",
+    "error": "Something went wrong. Please try again.",
+    "confirmationNumber": "Confirmation Number"
+  },
+  "gallery": {
+    "title": "Photo Gallery",
+    "all": "All",
+    "interior": "Interior",
+    "exterior": "Exterior",
+    "viewAll": "View All Photos"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "description": "Have questions? We'd love to hear from you.",
+    "name": "Your Name",
+    "email": "Your Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "info": "Contact Information",
+    "address": "Luxor, Egypt",
+    "phone": "+20 123 456 7890",
+    "emailLabel": "Email"
+  },
+  "features": {
+    "title": "Why Choose Us",
+    "feature1": "Prime Location",
+    "feature1Desc": "Close to all major attractions",
+    "feature2": "Modern Comfort",
+    "feature2Desc": "Luxurious amenities and facilities",
+    "feature3": "Great Value",
+    "feature3Desc": "Competitive pricing",
+    "feature4": "24/7 Support",
+    "feature4Desc": "Always here to help"
+  },
+  "footer": {
+    "description": "Your home away from home in beautiful Luxor",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "readMore": "Read More",
+    "learnMore": "Learn More"
+  }
+}

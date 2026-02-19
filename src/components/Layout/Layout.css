@@ -1,0 +1,26 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout.rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.layout.ltr {
+  direction: ltr;
+  text-align: left;
+}
+
+.main-content {
+  flex: 1;
+  padding-top: 80px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding-top: 70px;
+  }
+}
